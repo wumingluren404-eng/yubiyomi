@@ -1,0 +1,6 @@
+Japanese → Chinese glossary / 日中词库
+Chinese Wiktionary contributors, Japanese entries via Kaikki.org and Wiktextract.
+https://kaikki.org/zhwiktionary/rawdata.html
+https://zh.wiktionary.org/wiki/ (append the Japanese headword for the entry and its author history)
+Extracted from raw-wiktextract-data.jsonl.gz. Selected short katakana glosses, converted to simplified Chinese, removed annotations, merged senses and added local overrides.
+Adapted glossary licensed under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
